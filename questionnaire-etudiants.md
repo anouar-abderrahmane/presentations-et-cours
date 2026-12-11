@@ -15,6 +15,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Adresse e-mail (université) : abderrahmane.anouar@etu.univ-tlse2.fr
 - Année : [x] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) : je ne sais pas
+- Présent au cours du 11 Décembre à 14h
+
 
 ## 2. Parcours
 
